@@ -1,0 +1,221 @@
+﻿@model SisremaPrueba.Models.ViewModels.DetalleMatricula.DetalleMatriculaIndexViewModel
+
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="row g-3">
+    <!-- Filtro -->
+    <div class="col-12 col-xl-3">
+        <div class="card">
+            <div class="card-header">Filtro</div>
+            <div class="card-body">
+                <form method="get" class="vstack gap-3">
+                    <input type="hidden" name="mode" value="filter" />
+
+                    <div class="row g-2">
+                        <div class="col-6">
+                            <label asp-for="Filtro.IDDETALLEMATRICULA" class="form-label"></label>
+                            <input asp-for="Filtro.IDDETALLEMATRICULA" class="form-control" />
+                        </div>
+
+                    </div>
+
+                    <div>
+                        <label asp-for="Filtro.IDMATRICULA" class="form-label"></label>
+                        <select asp-for="Filtro.IDMATRICULA" asp-items="Model.Filtro.ListaMatricula" class="form-select">
+                            <option value="">(Todas)</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label asp-for="Filtro.IDCURSO" class="form-label"></label>
+                        <select asp-for="Filtro.IDCURSO" asp-items="Model.Filtro.ListaCurso" class="form-select">
+                            <option value="">(Todas)</option>
+                        </select>
+                    </div>
+                    <div class="row g-2">
+                        <div class="col-6">
+                            <label asp-for="Filtro.NOTA1" class="form-label"></label>
+                            <input asp-for="Filtro.NOTA1" class="form-control" />
+                        </div>
+                        <div class="col-6">
+                            <label asp-for="Filtro.NOTA2" class="form-label"></label>
+                            <input asp-for="Filtro.NOTA2" class="form-control" />
+                        </div>
+                        <div class="col-6">
+                            <label asp-for="Filtro.NOTA3" class="form-label"></label>
+                            <input asp-for="Filtro.NOTA3" class="form-control" />
+                        </div>
+                        <div class="col-6">
+                            <label asp-for="Filtro.NOTA4" class="form-label"></label>
+                            <input asp-for="Filtro.NOTA4" class="form-control" />
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <label asp-for="Filtro.PROMEDIO" class="form-label"></label>
+                        <input asp-for="Filtro.PROMEDIO" class="form-control" />
+                    </div>
+
+
+
+
+
+                    <div class="d-grid gap-2">
+                        <button type="submit" class="btn btn-primary">Aplicar Filtro</button>
+                    </div>
+                </form>
+
+                <form method="get" class="mt-2 d-grid">
+                    <input type="hidden" name="mode" value="all" />
+                    <button class="btn btn-outline-secondary">Mostrar todos</button>
+                </form>
+
+                <a class="btn btn-success mt-3 w-100" asp-action="Create">Crear</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Resultados -->
+    <div class="col-12 col-xl-9">
+        <div class="card">
+            <div class="card-header d-flex justify-content-between align-items-center">
+                <span>Resultados (@Model.Resultados?.TotalCount ?? 0)</span>
+            </div>
+            <div class="card-body p-0">
+                <form method="get" class="m-0 p-0">
+                    <input type="hidden" name="mode" value="filter" />
+                    <!-- Hiddens para conservar filtros al paginar -->
+                    <input type="hidden" name="Filtro.IDDETALLEMATRICULA" value="@(Model.Filtro.IDDETALLEMATRICULA)" />
+                    <input type="hidden" name="Filtro.IDMATRICULA" value="@(Model.Filtro.IDMATRICULA)" />
+                    <input type="hidden" name="Filtro.IDCURSO" value="@(Model.Filtro.IDCURSO)" />
+                    <input type="hidden" name="Filtro.NOTA1" value="@(Model.Filtro.NOTA1)" />
+                    <input type="hidden" name="Filtro.NOTA2" value="@(Model.Filtro.NOTA2)" />
+                    <input type="hidden" name="Filtro.NOTA3" value="@(Model.Filtro.NOTA3)" />
+                    <input type="hidden" name="Filtro.NOTA4" value="@(Model.Filtro.NOTA4)" />
+                    <input type="hidden" name="Filtro.PROMEDIO" value="@(Model.Filtro.PROMEDIO)" />
+                 
+
+
+
+
+                    
+                        <table class="table table-striped table-hover mb-0">
+                        <thead>
+                            <tr>
+                                <th>Matricula</th>
+                                <th>Cursos</th>
+                                <th>Nota:1</th>
+                                <th>Nota:2</th>
+                                <th>Nota:3</th>
+                                <th>Nota:4</th>
+                                <th>Promedio</th>
+                              
+                                <th></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @if (Model.Resultados is not null)
+                            {
+                                foreach (var p in Model.Resultados)
+                                {
+                                    <tr>
+                                        <td>@p.IDMATRICULA</td>
+                                        <td>@p.CURSOS?.NOMBRE</td>
+                                        <td>@p.NOTA1</td>
+                                        <td>@p.NOTA2</td>
+                                        <td>@p.NOTA3</td>
+                                        <td>@p.NOTA4</td>
+                                        <td>@p.PROMEDIO</td>
+                                       
+                                        <td class="text-nowrap">
+                                            <a class="btn btn-sm btn-outline-secondary" asp-action="Details" asp-route-id="@p.IDDETALLEMATRICULA">Consultar</a>
+                                            <a class="btn btn-sm btn-warning" asp-action="Edit" asp-route-id="@p.IDDETALLEMATRICULA">Editar</a>
+                                            <a class="btn btn-sm btn-danger" asp-action="Delete" asp-route-id="@p.IDDETALLEMATRICULA">Borrar</a>
+                                        </td>
+                                    </tr>
+                                }
+                            }
+                        </tbody>
+                        </table>
+                    
+                   
+
+                    <div class="p-3">
+                        @if (Model.Resultados is not null)
+                        {
+                            @await Html.PartialAsync("_Pagination", Model.Resultados)
+                        }
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@{
+/*<h1>Index</h1>
+ * 
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.MATRICULA)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.CURSOS)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.NOTA1)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.NOTA2)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.NOTA3)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.NOTA4)
+            </th>
+           
+            <th>
+                @Html.DisplayNameFor(model => model.PROMEDIO)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.MATRICULA.IDMATRICULA)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.CURSOS.DESCRIPCION)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.NOTA1)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.NOTA2)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.NOTA3)
+            </td>
+           
+            <td>
+                @Html.DisplayFor(modelItem => item.PROMEDIO)
+            </td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.IDDETALLEMATRICULA">Edit</a> |
+                <a asp-action="Details" asp-route-id="@item.IDDETALLEMATRICULA">Details</a> |
+                <a asp-action="Delete" asp-route-id="@item.IDDETALLEMATRICULA">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>*/
+}

@@ -1,0 +1,126 @@
+﻿@model SisremaPrueba.Models.Docente
+
+@{
+    ViewData["Title"] = "Details";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h1>Details</h1>
+
+<div>
+    <h4>Docente</h4>
+
+    <h1>Detalle Matrícula</h1>
+
+    <dl class="row">
+        <dt class="col-sm-3">ID Docente</dt>
+        <dd class="col-sm-9">@Model.IDDOCENTE</dd>
+        <dt class="col-sm-3">Nombre</dt>
+        <dd class="col-sm-9">@Model.NOMBRE</dd>
+        <dt class="col-sm-3">Apellido Paterno</dt>
+        <dd class="col-sm-9">@Model.APPATERNO</dd>
+        <dt class="col-sm-3">Apellido Materno</dt>
+       <dd class="col-sm-9">@Model.APMATERNO</dd>
+        <dt class="col-sm-3">Sexo</dt>
+        <dd class="col-sm-9">@Model.SEXO?.NOMBRE</dd>
+        <dt class="col-sm-3">Direccion</dt>
+        <dd class="col-sm-9">@Model.DIRECCION</dd>
+        <dt class="col-sm-3">Teléfono Celular</dt>
+        <dd class="col-sm-9">@Model.TELEFONOCELULAR</dd>
+        <dt class="col-sm-3">Teléfono Fijo</dt>
+        <dd class="col-sm-9">@Model.TELEFONOFIJO</dd>
+          <dt class="col-sm-3">Email</dt>
+        <dd class="col-sm-9">@Model.EMAIL</dd>
+        <dt class="col-sm-3">Fecha Contrato</dt>
+        <dd class="col-sm-9">@Model.FECHACONTRATO?.ToString("dd/MM/yyyy")</dd>
+        <dt class="col-sm-3">Modalidad Contrato</dt>
+        <dd class="col-sm-9">@Model.MODALIDADCONTRATO?.DESCRIPCION</dd>
+    
+        <dt class="col-sm-3">Contrato</dt>
+        <dd class="col-sm-9">
+            @($"{Model.MODALIDADCONTRATO?.NOMBRE} {Model.MODALIDADCONTRATO?.DESCRIPCION}")
+        </dd>
+
+    </dl>
+
+    <div class="d-flex gap-2">
+        <a asp-action="Edit" asp-route-id="@Model.IDDOCENTE" class="btn btn-warning">Editar</a>
+        <a asp-action="Index" class="btn btn-secondary">Volver</a>
+    </div>
+
+   @{
+       /*<hr />
+    <dl class="row">
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.NOMBRE)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.NOMBRE)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.APPATERNO)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.APPATERNO)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.APMATERNO)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.APMATERNO)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.SEXO)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.SEXO.NOMBRE)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.DIRECCION)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.DIRECCION)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.TELEFONOCELULAR)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.TELEFONOCELULAR)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.TELEFONOFIJO)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.TELEFONOFIJO)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.EMAIL)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.EMAIL)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.FECHACONTRATO)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.FECHACONTRATO)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.MODALIDADCONTRATO)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.MODALIDADCONTRATO.DESCRIPCION)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.BMODALIDAD)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.BMODALIDAD)
+        </dd>
+    </dl>
+</div>
+<div>
+    <a asp-action="Edit" asp-route-id="@Model?.IDDOCENTE">Edit</a> |
+    <a asp-action="Index">Back to List</a>
+</div>*/
+}

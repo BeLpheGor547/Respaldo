@@ -1,0 +1,11 @@
+C:\Users\diazj\source\repos\Respaldo\SisremaPrueba\SistemaEscolar.Core.Repositorios\bin\Debug\net8.0\SistemaEscolar.Core.Repositorios.deps.json
+C:\Users\diazj\source\repos\Respaldo\SisremaPrueba\SistemaEscolar.Core.Repositorios\bin\Debug\net8.0\SistemaEscolar.Core.Repositorios.dll
+C:\Users\diazj\source\repos\Respaldo\SisremaPrueba\SistemaEscolar.Core.Repositorios\bin\Debug\net8.0\SistemaEscolar.Core.Repositorios.pdb
+C:\Users\diazj\source\repos\Respaldo\SisremaPrueba\SistemaEscolar.Core.Repositorios\obj\Debug\net8.0\SistemaEscolar.Core.Repositorios.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\diazj\source\repos\Respaldo\SisremaPrueba\SistemaEscolar.Core.Repositorios\obj\Debug\net8.0\SistemaEscolar.Core.Repositorios.AssemblyInfoInputs.cache
+C:\Users\diazj\source\repos\Respaldo\SisremaPrueba\SistemaEscolar.Core.Repositorios\obj\Debug\net8.0\SistemaEscolar.Core.Repositorios.AssemblyInfo.cs
+C:\Users\diazj\source\repos\Respaldo\SisremaPrueba\SistemaEscolar.Core.Repositorios\obj\Debug\net8.0\SistemaEscolar.Core.Repositorios.csproj.CoreCompileInputs.cache
+C:\Users\diazj\source\repos\Respaldo\SisremaPrueba\SistemaEscolar.Core.Repositorios\obj\Debug\net8.0\SistemaEscolar.Core.Repositorios.dll
+C:\Users\diazj\source\repos\Respaldo\SisremaPrueba\SistemaEscolar.Core.Repositorios\obj\Debug\net8.0\refint\SistemaEscolar.Core.Repositorios.dll
+C:\Users\diazj\source\repos\Respaldo\SisremaPrueba\SistemaEscolar.Core.Repositorios\obj\Debug\net8.0\SistemaEscolar.Core.Repositorios.pdb
+C:\Users\diazj\source\repos\Respaldo\SisremaPrueba\SistemaEscolar.Core.Repositorios\obj\Debug\net8.0\ref\SistemaEscolar.Core.Repositorios.dll

@@ -1,0 +1,30 @@
+﻿@using SisremaPrueba.Models.ViewModels.Alumno
+@model AlumnoFormViewModel
+
+@{
+    ViewData["Title"] = "Edit";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h1>Edit</h1>
+
+<form asp-action="Edit" method="post">
+    @Html.AntiForgeryToken()
+    <input type="hidden" asp-for="Alumno.IIDALUMNO" />
+
+    <div class="mb-3">
+        <label class="form-label">ID</label>
+        <input class="form-control" value="@Model.Alumno.IIDALUMNO" disabled />
+    </div>
+
+    <partial name="_AlumnoFormBodyVM" model="Model" />
+
+    <div class="mt-3 d-flex gap-2">
+        <button type="submit" class="btn btn-primary">Guardar</button>
+        <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+    </div>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

@@ -1,0 +1,97 @@
+﻿@using SisremaPrueba.Models.ViewModels.DetalleMatricula
+@model DetalleMatriculaFormViewModel
+@{
+    ViewData["Title"] = "Edit";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<h1>Edit</h1>
+
+<h4>Matricula</h4>
+
+<form asp-action="Edit" method="post">
+    @Html.AntiForgeryToken()
+    <input type="hidden" asp-for="ListaDetalleMatricula.IDDETALLEMATRICULA" />
+
+    <div class="mb-3">
+        <label class="form-label">ID</label>
+        <input class="form-control" value="@Model.ListaDetalleMatricula.IDDETALLEMATRICULA" disabled />
+    </div>
+
+    <partial name="_DetalleMatriculaFormBodyVM" model="Model" />
+
+    <div class="mt-3 d-flex gap-2">
+        <button type="submit" class="btn btn-primary">Guardar</button>
+        <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+    </div>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
+
+
+@{
+    /*<h1>Edit</h1>
+
+<h4>DetalleMatricula</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Edit">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="IDDETALLEMATRICULA" />
+            <div class="form-group">
+                <label asp-for="IDMATRICULA" class="control-label"></label>
+                <select asp-for="IDMATRICULA" class="form-control" asp-items="ViewBag.IDMATRICULA"></select>
+                <span asp-validation-for="IDMATRICULA" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="IDCURSO" class="control-label"></label>
+                <select asp-for="IDCURSO" class="form-control" asp-items="ViewBag.IDCURSO"></select>
+                <span asp-validation-for="IDCURSO" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="NOTA1" class="control-label"></label>
+                <input asp-for="NOTA1" class="form-control" />
+                <span asp-validation-for="NOTA1" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="NOTA2" class="control-label"></label>
+                <input asp-for="NOTA2" class="form-control" />
+                <span asp-validation-for="NOTA2" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="NOTA3" class="control-label"></label>
+                <input asp-for="NOTA3" class="form-control" />
+                <span asp-validation-for="NOTA3" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="NOTA4" class="control-label"></label>
+                <input asp-for="NOTA4" class="form-control" />
+                <span asp-validation-for="NOTA4" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="NOTA5" class="control-label"></label>
+                <input asp-for="NOTA5" class="form-control" />
+                <span asp-validation-for="NOTA5" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="PROMEDIO" class="control-label"></label>
+                <input asp-for="PROMEDIO" class="form-control" />
+                <span asp-validation-for="PROMEDIO" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Save" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}*/
+}

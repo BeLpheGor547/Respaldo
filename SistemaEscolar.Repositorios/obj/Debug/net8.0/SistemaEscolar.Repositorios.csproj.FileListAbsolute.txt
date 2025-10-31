@@ -1,0 +1,17 @@
+C:\Users\diazj\source\repos\Respaldo\SisremaPrueba\SistemaEscolar.Repositorios\bin\Debug\net8.0\SistemaEscolar.Repositorios.deps.json
+C:\Users\diazj\source\repos\Respaldo\SisremaPrueba\SistemaEscolar.Repositorios\bin\Debug\net8.0\SistemaEscolar.Repositorios.runtimeconfig.json
+C:\Users\diazj\source\repos\Respaldo\SisremaPrueba\SistemaEscolar.Repositorios\bin\Debug\net8.0\SistemaEscolar.Repositorios.dll
+C:\Users\diazj\source\repos\Respaldo\SisremaPrueba\SistemaEscolar.Repositorios\bin\Debug\net8.0\SistemaEscolar.Repositorios.pdb
+C:\Users\diazj\source\repos\Respaldo\SisremaPrueba\SistemaEscolar.Repositorios\bin\Debug\net8.0\SistemaEscolar.Core.Repositorios.dll
+C:\Users\diazj\source\repos\Respaldo\SisremaPrueba\SistemaEscolar.Repositorios\bin\Debug\net8.0\SistemaEscolar.Core.Repositorios.pdb
+C:\Users\diazj\source\repos\Respaldo\SisremaPrueba\SistemaEscolar.Repositorios\obj\Debug\net8.0\SistemaEscolar.Repositorios.csproj.AssemblyReference.cache
+C:\Users\diazj\source\repos\Respaldo\SisremaPrueba\SistemaEscolar.Repositorios\obj\Debug\net8.0\SistemaEscolar.Repositorios.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\diazj\source\repos\Respaldo\SisremaPrueba\SistemaEscolar.Repositorios\obj\Debug\net8.0\SistemaEscolar.Repositorios.AssemblyInfoInputs.cache
+C:\Users\diazj\source\repos\Respaldo\SisremaPrueba\SistemaEscolar.Repositorios\obj\Debug\net8.0\SistemaEscolar.Repositorios.AssemblyInfo.cs
+C:\Users\diazj\source\repos\Respaldo\SisremaPrueba\SistemaEscolar.Repositorios\obj\Debug\net8.0\SistemaEscolar.Repositorios.csproj.CoreCompileInputs.cache
+C:\Users\diazj\source\repos\Respaldo\SisremaPrueba\SistemaEscolar.Repositorios\obj\Debug\net8.0\SistemaE.6B026C62.Up2Date
+C:\Users\diazj\source\repos\Respaldo\SisremaPrueba\SistemaEscolar.Repositorios\obj\Debug\net8.0\SistemaEscolar.Repositorios.dll
+C:\Users\diazj\source\repos\Respaldo\SisremaPrueba\SistemaEscolar.Repositorios\obj\Debug\net8.0\refint\SistemaEscolar.Repositorios.dll
+C:\Users\diazj\source\repos\Respaldo\SisremaPrueba\SistemaEscolar.Repositorios\obj\Debug\net8.0\SistemaEscolar.Repositorios.pdb
+C:\Users\diazj\source\repos\Respaldo\SisremaPrueba\SistemaEscolar.Repositorios\obj\Debug\net8.0\SistemaEscolar.Repositorios.genruntimeconfig.cache
+C:\Users\diazj\source\repos\Respaldo\SisremaPrueba\SistemaEscolar.Repositorios\obj\Debug\net8.0\ref\SistemaEscolar.Repositorios.dll

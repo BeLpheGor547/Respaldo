@@ -1,0 +1,60 @@
+﻿@using SisremaPrueba.Models.ViewModels.Docentes
+@model DocenteFormViewModel
+
+<div class="form-group">
+    <label asp-for="Docente.NOMBRE" class="control-label"></label>
+    <input asp-for="Docente.NOMBRE" class="form-control" />
+    <span asp-validation-for="Docente.NOMBRE" class="text-danger"></span>
+</div>
+<div class="form-group">
+    <label asp-for="Docente.APPATERNO" class="control-label"></label>
+    <input asp-for="Docente.APPATERNO" class="form-control" />
+    <span asp-validation-for="Docente.APPATERNO" class="text-danger"></span>
+</div>
+<div class="form-group">
+    <label asp-for="Docente.APMATERNO" class="control-label"></label>
+    <input asp-for="Docente.APMATERNO" class="form-control" />
+    <span asp-validation-for="Docente.APMATERNO" class="text-danger"></span>
+</div>
+<div class="mb-3">
+    <label asp-for="Docente.IIDSEXO" class="control-label"></label>
+    <select asp-for="Docente.IIDSEXO" asp-items="Model.ListaSexo" class="form-select"></select>
+    <span asp-validation-for="Docente.IIDSEXO" class="text-danger"></span>
+</div>
+
+<div class="form-group">
+    <label asp-for="Docente.DIRECCION" class="control-label"></label>
+    <input asp-for="Docente.DIRECCION" class="form-control" />
+    <span asp-validation-for="Docente.DIRECCION" class="text-danger"></span>
+</div>
+<div class="form-group">
+    <label asp-for="Docente.TELEFONOCELULAR" class="control-label"></label>
+    <input asp-for="Docente.TELEFONOCELULAR" class="form-control" />
+    <span asp-validation-for="Docente.TELEFONOCELULAR" class="text-danger"></span>
+</div>
+<div class="form-group">
+    <label asp-for="Docente.TELEFONOFIJO" class="control-label"></label>
+    <input asp-for="Docente.TELEFONOFIJO" class="form-control" />
+    <span asp-validation-for="Docente.TELEFONOFIJO" class="text-danger"></span>
+</div>
+<div class="form-group">
+    <label asp-for="Docente.EMAIL" class="control-label"></label>
+    <input asp-for="Docente.EMAIL" class="form-control" />
+    <span asp-validation-for="Docente.EMAIL" class="text-danger"></span>
+</div>
+<div class="form-group">
+    <label asp-for="Docente.FECHACONTRATO" class="control-label"></label>
+    <input asp-for="Docente.FECHACONTRATO" class="form-control" />
+    <span asp-validation-for="Docente.FECHACONTRATO" class="text-danger"></span>
+</div>
+
+<div class="mb-3">
+    <label asp-for="Docente.IDMODALIDADCONTRATO" class="control-label"></label>
+    <select asp-for="Docente.IDMODALIDADCONTRATO" asp-items="Model.ListaModalidadContrato" class="form-select"></select>
+    <span asp-validation-for="Docente.IDMODALIDADCONTRATO" class="text-danger"></span>
+</div>
+<div class="mb-3">
+    <label class="form-label">Modalidad</label>
+    <select asp-for="ModalidadSeleccionados" asp-items="Model.Modalidad" class="form-select" multiple size="6"></select>
+</div>
+

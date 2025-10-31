@@ -1,0 +1,81 @@
+﻿@using SisremaPrueba.Models.ViewModels.Matricula
+@model MatriculaFormViewModel
+
+<div class="form-group">
+    <label asp-for="Matricula.IDPERIODO" class="control-label"></label>
+    <select asp-for="Matricula.IDPERIODO" class="form-control" asp-items="Model.ListaPeriodo"></select>
+</div>
+
+<div class="form-group">
+    <label asp-for="Matricula.NUMEROMATRICULA" class="control-label"></label>
+    <div class="input-group">
+        <input asp-for="Matricula.NUMEROMATRICULA" id="numeroMatriculaInput" class="form-control" readonly />
+        <button type="button" id="btnGenerarNumero" class="btn btn-outline-secondary">Generar</button>
+    </div>
+    <span asp-validation-for="Matricula.NUMEROMATRICULA" class="text-danger"></span>
+</div>
+<div class="form-group">
+    <label asp-for="Matricula.FECHAINICIO" class="control-label"></label>
+    <input asp-for="Matricula.FECHAINICIO" type="date" class="form-control" />
+    <span asp-validation-for="Matricula.FECHAINICIO" class="text-danger"></span>
+</div>
+
+<div class="form-group">
+    <label asp-for="Matricula.FECHAFIN" class="control-label"></label>
+    <input asp-for="Matricula.FECHAFIN" type="date" class="form-control" />
+    <span asp-validation-for="Matricula.FECHAFIN" class="text-danger"></span>
+</div>
+<div class="form-group">
+    <label asp-for="Matricula.IDGRADO" class="control-label"></label>
+    <select asp-for="Matricula.IDGRADO" class="form-control" asp-items="Model.ListaGrados"></select>
+</div>
+<div class="form-group">
+    <label asp-for="Matricula.IDSECCION" class="control-label"></label>
+    <select asp-for="Matricula.IDSECCION" class="form-control" asp-items="Model.ListaSecciones"></select>
+</div>
+<div class="form-group">
+    <label asp-for="Matricula.IIDALUMNO" class="control-label"></label>
+    <select asp-for="Matricula.IIDALUMNO" class="form-control" asp-items="Model.ListaAlumnos"></select>
+</div>
+@section Scripts {
+    <script>
+        (function () {
+            const periodoSelect = document.getElementById('periodoSelect');
+            const btnGenerar = document.getElementById('btnGenerarNumero');
+            const inputNumero = document.getElementById('numeroMatriculaInput');
+
+            async function generarNumero() {
+                const periodoId = periodoSelect.value;
+                if (!periodoId) {
+                    alert('Selecciona un periodo antes de generar el número.');
+                    return;
+                }
+                btnGenerar.disabled = true;
+                btnGenerar.innerText = 'Generando...';
+                try {
+                    const resp = await fetch(`/Matriculas/GenerateNumber?periodoId=${encodeURIComponent(periodoId)}`, { method: 'GET', credentials: 'same-origin' });
+                    if (!resp.ok) throw new Error('Error al generar número');
+                    const data = await resp.json();
+                    if (data && data.numero) {
+                        inputNumero.value = data.numero;
+                    } else {
+                        alert('No se obtuvo número de matrícula.');
+                    }
+                } catch (err) {
+                    console.error(err);
+                    alert('Error generando número de matrícula.');
+                } finally {
+                    btnGenerar.disabled = false;
+                    btnGenerar.innerText = 'Generar';
+                }
+            }
+
+            btnGenerar.addEventListener('click', generarNumero);
+
+            // Limpiar número al cambiar de periodo (opcional: generar automáticamente si deseas)
+            periodoSelect.addEventListener('change', function () {
+                inputNumero.value = '';
+            });
+        })();
+    </script>
+}

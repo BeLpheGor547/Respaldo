@@ -1,0 +1,223 @@
+﻿@model SisremaPrueba.Models.ViewModels.Alumno.AlumnoIndexViewModel
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+@{
+
+
+    <div class="row g-3">
+        <!-- Filtro -->
+        <div class="col-12 col-xl-3">
+            <div class="card">
+                <div class="card-header">Filtro</div>
+                <div class="card-body">
+                    <form method="get" class="vstack gap-2">
+                        <input type="hidden" name="mode" value="filter" />
+
+                        <div class="row g-2">
+                            <div class="col">
+                                <label class="form-label">ID de Alumno</label>
+                                <input class="form-control" name="Filtro.IIDALUMNO" value="@Model.Filtro.IIDALUMNO" />
+                            </div>
+                            </div>
+                        <div class="col">
+                            <label class="form-label">Nombre contiene</label>
+                            <input class="form-control" name="Filtro.NOMBRE" value="@Model.Filtro.NOMBRE" />
+                        </div>
+                        <div class="col">
+                            <label class="form-label">Apellido Paterno contiene</label>
+                            <input class="form-control" name="Filtro.APPATERNO" value="@Model.Filtro.APPATERNO" />
+                        </div>
+                        <div class="col">
+                            <label class="form-label">Apellido Materno contiene</label>
+                            <input class="form-control" name="Filtro.APMATERNO" value="@Model.Filtro.APMATERNO" />
+                        </div>
+
+                        <div class="row g-2">
+                            <div class="col">
+                                <label class="form-label">Fecha de Nacimiento</label>
+                                <input type="date" class="form-control" name="Filtro.FECHANACIMIENTO" value="@(Model.Filtro.FECHANACIMIENTO?.ToString("yyyy-MM-dd"))" />
+                            </div>
+
+                        </div>
+                        <div>
+                            <label asp-for="Filtro.IIDSEXO" class="form-label">Sexo</label>
+                            <select asp-for="Filtro.IIDSEXO" asp-items="Model.Filtro.ListaSexo" class="form-select">
+                                <option value="">(Genero)</option>
+                            </select>
+                        </div>
+                        <div class="col">
+                            <label class="form-label">Teléfono de Alumno</label>
+                            <input class="form-control" name="Filtro.TELEFONO" value="@Model.Filtro.TELEFONO" />
+                        </div>
+                        <div class="col">
+                            <label class="form-label">Habilitado</label>
+                            <select asp-for="Filtro.HabilitadosSeleccionados" asp-items="Model.Filtro.Habilitados" class="form-select" multiple size="6"></select>
+                        </div>
+
+
+
+
+                      
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-primary">Aplicar Filtro</button>
+                        </div>
+                    </form>
+
+                    <form method="get" class="mt-2 d-grid">
+                        <input type="hidden" name="mode" value="all" />
+                        <button class="btn btn-outline-secondary">Mostrar todos</button>
+                    </form>
+
+                    <a class="btn btn-success mt-3 w-100" asp-action="Create">Crear</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Resultados -->
+        <div class="col-12 col-xl-9">
+            <div class="card">
+                <div class="card-header d-flex justify-content-between align-items-center">
+                    <span>Resultados (@Model.Resultados?.TotalCount ?? 0)</span>
+                </div>
+                <div class="card-body p-0">
+                    <form method="get" class="m-0 p-0">
+                        <input type="hidden" name="mode" value="filter" />
+                        <!-- Hiddens para conservar filtros al paginar -->
+                        <input type="hidden" name="Filtro.IIDALUMNO" value="@(Model.Filtro.IIDALUMNO)" />
+                        <input type="hidden" name="Filtro.NOMBRE" value="@(Model.Filtro.NOMBRE)" />
+                        <input type="hidden" name="Filtro.APPATERNO" value="@(Model.Filtro.APPATERNO)" />
+                        <input type="hidden" name="Filtro.APMATERNO" value="@(Model.Filtro.APMATERNO)" />
+                        <input type="hidden" name="Filtro.FECHANACIMIENTO" value="@(Model.Filtro.FECHANACIMIENTO?.ToString("yyyy-MM-dd"))" />
+                                               
+                        @foreach (var f in Model.Filtro.HabilitadosSeleccionados)
+                        {
+                            <input type="hidden" name="Filtro.HabilitadosSeleccionados" value="@f" />
+                        }
+                        
+
+                        <table class="table table-striped table-hover mb-0">
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Nombre</th>
+                                    <th>Apellido Paterno</th>
+                                    <th>Apellido Materno</th>
+                                    <th>Fecha de Nacimiento</th>
+                                    <th>Sexo</th>
+                                    <th>Teléfono</th>
+                                    <th class="text-center">Acciones</th>
+
+                                    <th></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @if (Model.Resultados is not null)
+                                {
+                                    foreach (var p in Model.Resultados)
+                                    {
+                                        <tr>
+                                            <td>@p.IIDALUMNO</td>
+                                            <td>@p.NOMBRE</td>
+                                            <td>@p.APPATERNO</td>
+                                            <td>@p.APMATERNO</td>
+                                            <td>@p.FECHANACIMIENTO</td>
+                                            <td>@p.SEXO?.NOMBRE</td>
+                                            <td>@p.TELEFONO</td>
+                                           
+
+                                            <td class="text-nowrap">
+                                                <a class="btn btn-sm btn-outline-secondary" asp-action="Details" asp-route-id="@p.IIDALUMNO">Consultar</a>
+                                                <a class="btn btn-sm btn-warning" asp-action="Edit" asp-route-id="@p.IIDALUMNO">Editar</a>
+                                                <a class="btn btn-sm btn-danger" asp-action="Delete" asp-route-id="@p.IIDALUMNO">Borrar</a>
+                                            </td>
+                                        </tr>
+                                    }
+                                }
+                            </tbody>
+                        </table>
+
+                        <div class="p-3">
+                            @if (Model.Resultados is not null)
+                            {
+                                @await Html.PartialAsync("_Pagination", Model.Resultados)
+                            }
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    /*<h1>Index</h1>
+     * 
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.NOMBRE)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.APPATERNO)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.APMATERNO)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.FECHANACIMIENTO)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.IIDSEXO)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.TELEFONO)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.BHABILITADO)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.NOMBRE)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.APPATERNO)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.APMATERNO)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.FECHANACIMIENTO)
+            </td>
+            <td>
+    @{
+        /* @Html.DisplayFor(modelItem => item.IIDSEXO)*/
+    }
+          @{
+              /*@item.SEXO.NOMBRE
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.TELEFONO)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.BHABILITADO)
+            </td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.IIDALUMNO">Edit</a> |
+                <a asp-action="Details" asp-route-id="@item.IIDALUMNO">Details</a> |
+                <a asp-action="Delete" asp-route-id="@item.IIDALUMNO">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>*/
+}

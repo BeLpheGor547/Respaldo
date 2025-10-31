@@ -1,0 +1,276 @@
+﻿@model SisremaPrueba.Models.ViewModels.Docentes.DocenteIndexViewModel
+
+
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<div class="row g-3">
+    <!-- Filtro -->
+    <div class="col-12 col-xl-3">
+        <div class="card">
+            <div class="card-header">Filtro</div>
+            <div class="card-body">
+                <form method="get" class="vstack gap-2">
+                    <input type="hidden" name="mode" value="filter" />
+
+                    <div class="row g-2">
+                        <div class="col">
+                            <label class="form-label">ID de Docente</label>
+                            <input class="form-control" name="Filtro.IDDOCENTE" value="@Model.Filtro.IDDOCENTE " />
+                        </div>
+                    </div>
+                    <div class="col">
+                        <label class="form-label">Nombre contiene</label>
+                        <input class="form-control" name="Filtro.NOMBRE" value="@Model.Filtro.NOMBRE" />
+                    </div>
+                    <div class="col">
+                        <label class="form-label">Apellido Paterno contiene</label>
+                        <input class="form-control" name="Filtro.APPATERNO" value="@Model.Filtro.APPATERNO" />
+                    </div>
+                    <div class="col">
+                        <label class="form-label">Apellido Materno contiene</label>
+                        <input class="form-control" name="Filtro.APMATERNO" value="@Model.Filtro.APMATERNO" />
+                    </div>
+                    <div>
+                        <label asp-for="Filtro.IIDSEXO" class="form-label">Sexo</label>
+                        <select asp-for="Filtro.IIDSEXO" asp-items="Model.Filtro.ListaSexo" class="form-select">
+                            <option value="">(Genero)</option>
+                        </select>
+                    </div>
+                    
+
+                    <div class="col">
+                        <label class="form-label">Direccion</label>
+                        <input class="form-control" name="Filtro.DIRECCION" value="@Model.Filtro.DIRECCION" />
+                    </div>
+                    <div class="col">
+                        <label class="form-label">Teléfono de Celular</label>
+                        <input class="form-control" name="Filtro.TELEFONOCELULAR" value="@Model.Filtro.TELEFONOCELULAR" />
+                    </div>
+                    <div class="col">
+                        <label class="form-label">Teléfono de Fijo</label>
+                        <input class="form-control" name="Filtro.TELEFONOFIJO" value="@Model.Filtro.TELEFONOFIJO" />
+                    </div>
+                    <div class="col">
+                        <label class="form-label">Email</label>
+                        <input class="form-control" name="Filtro.EMAIL" value="@Model.Filtro.EMAIL" />
+                    </div>
+
+                    <div class="row g-2">
+                        <div class="col">
+                            <label class="form-label">Fecha de Contrato</label>
+                            <input type="date" class="form-control" name="Filtro.FECHACONTRATO" value="@(Model.Filtro.FECHACONTRATO?.ToString("yyyy-MM-dd"))" />
+                        </div>
+
+                    </div>
+                    <div>
+                        <label asp-for="Filtro.IDMODALIDADCONTRATO" class="form-label">Contarto</label>
+                        <select asp-for="Filtro.IDMODALIDADCONTRATO" asp-items="Model.Filtro.ListaModalidadContrato" class="form-select">
+                            <option value="">(Genero)</option>
+                        </select>
+                    </div>
+
+                    <div class="col">
+                        <label class="form-label">Modalidad</label>
+                        <select asp-for="Filtro.ModalidadSeleccionados" asp-items="Model.Filtro.Modalidad" class="form-select" multiple size="6"></select>
+                    </div>
+
+
+
+
+
+                    <div class="d-grid gap-2">
+                        <button type="submit" class="btn btn-primary">Aplicar Filtro</button>
+                    </div>
+                </form>
+
+                <form method="get" class="mt-2 d-grid">
+                    <input type="hidden" name="mode" value="all" />
+                    <button class="btn btn-outline-secondary">Mostrar todos</button>
+                </form>
+
+                <a class="btn btn-success mt-3 w-100" asp-action="Create">Crear</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Resultados -->
+    <div class="col-12 col-xl-9">
+        <div class="card">
+            <div class="card-header d-flex justify-content-between align-items-center">
+                <span>Resultados (@Model.Resultados?.TotalCount ?? 0)</span>
+            </div>
+            <div class="card-body p-0">
+                <form method="get" class="m-0 p-0">
+                    <input type="hidden" name="mode" value="filter" />
+                    <!-- Hiddens para conservar filtros al paginar -->
+                    <input type="hidden" name="Filtro.IIDALUMNO" value="@(Model.Filtro.IDDOCENTE)" />
+                    <input type="hidden" name="Filtro.NOMBRE" value="@(Model.Filtro.NOMBRE)" />
+                    <input type="hidden" name="Filtro.APPATERNO" value="@(Model.Filtro.APPATERNO)" />
+                    <input type="hidden" name="Filtro.APMATERNO" value="@(Model.Filtro.APMATERNO)" />
+                    <input type="hidden" name="Filtro.IIDSEXO" value="@(Model.Filtro.IIDSEXO)" />
+                    <input type="hidden" name="Filtro.DIRECCION" value="@(Model.Filtro.DIRECCION)" />
+                    <input type="hidden" name="Filtro.TELEFONOCELULAR" value="@(Model.Filtro.TELEFONOCELULAR)" />
+                    <input type="hidden" name="Filtro.TELEFONOFIJO" value="@(Model.Filtro.TELEFONOFIJO)" />
+                    <input type="hidden" name="Filtro.EMAIL" value="@(Model.Filtro.EMAIL)" />
+                    <input type="hidden" name="Filtro.FECHACONTRATO" value="@(Model.Filtro.FECHACONTRATO?.ToString("yyyy-MM-dd"))" />
+                    <input type="hidden" name="Filtro.IDMODALIDADCONTRATO" value="@(Model.Filtro.IDMODALIDADCONTRATO)" />
+                    @foreach (var m in Model.Filtro.ModalidadSeleccionados)
+                    {
+                        <input type="hidden" name="Filtro.ModalidadSeleccionados" value="@m" />
+                    }
+
+
+
+                  
+
+                    <table class="table table-striped table-hover mb-0">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Nombre</th>
+                                <th>Apellido Paterno</th>
+                                <th>Apellido Materno</th>
+                                <th>Sexo</th>
+                                <th>Fecha de Contrato</th>
+                                <th>Modalidad de Contrato</th>
+
+                                <th class="text-center">Acciones</th>
+
+                                <th></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @if (Model.Resultados is not null)
+                            {
+                                foreach (var p in Model.Resultados)
+                                {
+                                    <tr>
+                                        <td>@p.IDDOCENTE</td>
+                                        <td>@p.NOMBRE</td>
+                                        <td>@p.APPATERNO</td>
+                                        <td>@p.APMATERNO</td>
+                                        <td>@p.SEXO?.NOMBRE</td>
+                                        <td>@p.FECHACONTRATO</td>
+                                        <td>
+                                            @($"{p.MODALIDADCONTRATO?.NOMBRE} {p.MODALIDADCONTRATO?.DESCRIPCION} ")
+
+
+                                        
+
+
+                                        <td class="text-nowrap">
+                                            <a class="btn btn-sm btn-outline-secondary" asp-action="Details" asp-route-id="@p.IDDOCENTE">Consultar</a>
+                                            <a class="btn btn-sm btn-warning" asp-action="Edit" asp-route-id="@p.IDDOCENTE">Editar</a>
+                                            <a class="btn btn-sm btn-danger" asp-action="Delete" asp-route-id="@p.IDDOCENTE">Borrar</a>
+                                        </td>
+                                    </tr>
+                                }
+                            }
+                        </tbody>
+                    </table>
+
+                    <div class="p-3">
+                        @if (Model.Resultados is not null)
+                        {
+                            @await Html.PartialAsync("_Pagination", Model.Resultados)
+                        }
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@{
+    /*<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.NOMBRE)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.APPATERNO)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.APMATERNO)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.SEXO)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.DIRECCION)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.TELEFONOCELULAR)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.TELEFONOFIJO)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.EMAIL)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.FECHACONTRATO)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.MODALIDADCONTRATO)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.BMODALIDAD)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.NOMBRE)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.APPATERNO)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.APMATERNO)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.SEXO.NOMBRE)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.DIRECCION)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.TELEFONOCELULAR)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.TELEFONOFIJO)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.EMAIL)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.FECHACONTRATO)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.MODALIDADCONTRATO.DESCRIPCION)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.BMODALIDAD)
+            </td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.IDDOCENTE">Edit</a> |
+                <a asp-action="Details" asp-route-id="@item.IDDOCENTE">Details</a> |
+                <a asp-action="Delete" asp-route-id="@item.IDDOCENTE">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>*/
+}

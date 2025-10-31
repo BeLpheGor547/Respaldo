@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SisremaPrueba", "SisremaPrueba\SisremaPrueba.csproj", "{C6718857-7F3B-4DCB-AEA5-E62F004158C6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SistemaEscolar", "SistemaEscolar\SistemaEscolar.csproj", "{72D06CE5-4EAD-450C-90EE-5A2BAA7FCE6B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SistemaEscolar.Repositorios", "SistemaEscolar.Repositorios\SistemaEscolar.Repositorios.csproj", "{B55251E4-487E-4DD7-A220-7D3F458003F2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SistemaEscolar.Core", "SistemaEscolar.Core\SistemaEscolar.Core.csproj", "{FA59BB25-E561-45BC-8404-8C995A989A96}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SistemaEscolar.ReglasNegocio", "SistemaEscolar.ReglasNegocio\SistemaEscolar.ReglasNegocio.csproj", "{62B2E777-0D5E-4661-AC43-A8E0A85EC24F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SistemaEscolar.Core.Repositorios", "SistemaEscolar.Core.Repositorios\SistemaEscolar.Core.Repositorios.csproj", "{2EF9CC7A-3F4A-468D-8D3A-2AC8EB76370A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SistemaEscolar.Servicios.Jwt", "SistemaEscolar.Servicios.Jwt\SistemaEscolar.Servicios.Jwt.csproj", "{5B9A9FF2-9493-46C7-AD57-F899548FF202}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C6718857-7F3B-4DCB-AEA5-E62F004158C6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C6718857-7F3B-4DCB-AEA5-E62F004158C6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C6718857-7F3B-4DCB-AEA5-E62F004158C6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C6718857-7F3B-4DCB-AEA5-E62F004158C6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{72D06CE5-4EAD-450C-90EE-5A2BAA7FCE6B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{72D06CE5-4EAD-450C-90EE-5A2BAA7FCE6B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{72D06CE5-4EAD-450C-90EE-5A2BAA7FCE6B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{72D06CE5-4EAD-450C-90EE-5A2BAA7FCE6B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B55251E4-487E-4DD7-A220-7D3F458003F2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B55251E4-487E-4DD7-A220-7D3F458003F2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B55251E4-487E-4DD7-A220-7D3F458003F2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B55251E4-487E-4DD7-A220-7D3F458003F2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FA59BB25-E561-45BC-8404-8C995A989A96}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FA59BB25-E561-45BC-8404-8C995A989A96}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FA59BB25-E561-45BC-8404-8C995A989A96}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FA59BB25-E561-45BC-8404-8C995A989A96}.Release|Any CPU.Build.0 = Release|Any CPU
+		{62B2E777-0D5E-4661-AC43-A8E0A85EC24F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{62B2E777-0D5E-4661-AC43-A8E0A85EC24F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{62B2E777-0D5E-4661-AC43-A8E0A85EC24F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{62B2E777-0D5E-4661-AC43-A8E0A85EC24F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2EF9CC7A-3F4A-468D-8D3A-2AC8EB76370A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2EF9CC7A-3F4A-468D-8D3A-2AC8EB76370A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2EF9CC7A-3F4A-468D-8D3A-2AC8EB76370A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2EF9CC7A-3F4A-468D-8D3A-2AC8EB76370A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5B9A9FF2-9493-46C7-AD57-F899548FF202}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5B9A9FF2-9493-46C7-AD57-F899548FF202}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5B9A9FF2-9493-46C7-AD57-F899548FF202}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5B9A9FF2-9493-46C7-AD57-F899548FF202}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B47DFC61-E321-41C6-B3CE-E5938D87B0AC}
+	EndGlobalSection
+EndGlobal

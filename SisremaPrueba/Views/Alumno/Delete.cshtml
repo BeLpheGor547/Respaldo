@@ -1,0 +1,29 @@
+﻿@model SisremaPrueba.Models.Alumno
+
+@{
+    ViewData["Title"] = "Delete";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h1>Delete</h1>
+
+@if (TempData["ErrorMessage"] is string msg)
+{
+    <div class="alert alert-danger">@msg</div>
+}
+
+<h3>Are you sure you want to delete this?</h3>
+<div>
+    <h4>Alumno</h4>
+    <div class="alert alert-warning">
+        ¿Seguro que deseas borrar el producto <strong>@Model.NOMBRE</strong> (ID: @Model.IIDALUMNO)?
+    </div>
+
+    <form asp-action="Delete">
+        @Html.AntiForgeryToken()
+        <input type="hidden" asp-for="IIDALUMNO" />
+        <button type="submit" class="btn btn-danger">Borrar</button>
+        <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+        <a asp-action="Index">Back to List</a>
+    </form>
+</div>

@@ -1,0 +1,1090 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{62B2E777-0D5E-4661-AC43-A8E0A85EC24F}|SistemaEscolar.ReglasNegocio\\SistemaEscolar.ReglasNegocio.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sistemaescolar.reglasnegocio\\reglasdenegocios\\iniciodesecionreglan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62B2E777-0D5E-4661-AC43-A8E0A85EC24F}|SistemaEscolar.ReglasNegocio\\SistemaEscolar.ReglasNegocio.csproj|solutionrelative:sistemaescolar.reglasnegocio\\reglasdenegocios\\iniciodesecionreglan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B55251E4-487E-4DD7-A220-7D3F458003F2}|SistemaEscolar.Repositorios\\SistemaEscolar.Repositorios.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sistemaescolar.repositorios\\repositorios\\repositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B55251E4-487E-4DD7-A220-7D3F458003F2}|SistemaEscolar.Repositorios\\SistemaEscolar.Repositorios.csproj|solutionrelative:sistemaescolar.repositorios\\repositorios\\repositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B55251E4-487E-4DD7-A220-7D3F458003F2}|SistemaEscolar.Repositorios\\SistemaEscolar.Repositorios.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sistemaescolar.repositorios\\repositorios\\alumnorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B55251E4-487E-4DD7-A220-7D3F458003F2}|SistemaEscolar.Repositorios\\SistemaEscolar.Repositorios.csproj|solutionrelative:sistemaescolar.repositorios\\repositorios\\alumnorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B55251E4-487E-4DD7-A220-7D3F458003F2}|SistemaEscolar.Repositorios\\SistemaEscolar.Repositorios.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sistemaescolar.repositorios\\sistemaescolar.repositorios.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B55251E4-487E-4DD7-A220-7D3F458003F2}|SistemaEscolar.Repositorios\\SistemaEscolar.Repositorios.csproj|solutionrelative:sistemaescolar.repositorios\\sistemaescolar.repositorios.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B9A9FF2-9493-46C7-AD57-F899548FF202}|SistemaEscolar.Servicios.Jwt\\SistemaEscolar.Servicios.Jwt.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sistemaescolar.servicios.jwt\\tokenservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B9A9FF2-9493-46C7-AD57-F899548FF202}|SistemaEscolar.Servicios.Jwt\\SistemaEscolar.Servicios.Jwt.csproj|solutionrelative:sistemaescolar.servicios.jwt\\tokenservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B9A9FF2-9493-46C7-AD57-F899548FF202}|SistemaEscolar.Servicios.Jwt\\SistemaEscolar.Servicios.Jwt.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sistemaescolar.servicios.jwt\\jwtextensor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B9A9FF2-9493-46C7-AD57-F899548FF202}|SistemaEscolar.Servicios.Jwt\\SistemaEscolar.Servicios.Jwt.csproj|solutionrelative:sistemaescolar.servicios.jwt\\jwtextensor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B9A9FF2-9493-46C7-AD57-F899548FF202}|SistemaEscolar.Servicios.Jwt\\SistemaEscolar.Servicios.Jwt.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sistemaescolar.servicios.jwt\\sistemaescolar.servicios.jwt.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5B9A9FF2-9493-46C7-AD57-F899548FF202}|SistemaEscolar.Servicios.Jwt\\SistemaEscolar.Servicios.Jwt.csproj|solutionrelative:sistemaescolar.servicios.jwt\\sistemaescolar.servicios.jwt.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72D06CE5-4EAD-450C-90EE-5A2BAA7FCE6B}|SistemaEscolar\\SistemaEscolar.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sistemaescolar\\sistemaescolar.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{72D06CE5-4EAD-450C-90EE-5A2BAA7FCE6B}|SistemaEscolar\\SistemaEscolar.csproj|solutionrelative:sistemaescolar\\sistemaescolar.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B55251E4-487E-4DD7-A220-7D3F458003F2}|SistemaEscolar.Repositorios\\SistemaEscolar.Repositorios.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sistemaescolar.repositorios\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B55251E4-487E-4DD7-A220-7D3F458003F2}|SistemaEscolar.Repositorios\\SistemaEscolar.Repositorios.csproj|solutionrelative:sistemaescolar.repositorios\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B9A9FF2-9493-46C7-AD57-F899548FF202}|SistemaEscolar.Servicios.Jwt\\SistemaEscolar.Servicios.Jwt.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sistemaescolar.servicios.jwt\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B9A9FF2-9493-46C7-AD57-F899548FF202}|SistemaEscolar.Servicios.Jwt\\SistemaEscolar.Servicios.Jwt.csproj|solutionrelative:sistemaescolar.servicios.jwt\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72D06CE5-4EAD-450C-90EE-5A2BAA7FCE6B}|SistemaEscolar\\SistemaEscolar.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sistemaescolar\\controllers\\iniciosecionescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72D06CE5-4EAD-450C-90EE-5A2BAA7FCE6B}|SistemaEscolar\\SistemaEscolar.csproj|solutionrelative:sistemaescolar\\controllers\\iniciosecionescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sisremaprueba\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|solutionrelative:sisremaprueba\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sisremaprueba\\views\\alumno\\_alumnoformbodyvm.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|solutionrelative:sisremaprueba\\views\\alumno\\_alumnoformbodyvm.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sisremaprueba\\migrations\\20251026171128_migraciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|solutionrelative:sisremaprueba\\migrations\\20251026171128_migraciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sisremaprueba\\views\\alumno\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|solutionrelative:sisremaprueba\\views\\alumno\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sisremaprueba\\views\\alumno\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|solutionrelative:sisremaprueba\\views\\alumno\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sisremaprueba\\models\\viewmodels\\alumno\\alumnoformviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|solutionrelative:sisremaprueba\\models\\viewmodels\\alumno\\alumnoformviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sisremaprueba\\views\\alumno\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|solutionrelative:sisremaprueba\\views\\alumno\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sisremaprueba\\views\\alumno\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|solutionrelative:sisremaprueba\\views\\alumno\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sisremaprueba\\views\\alumno\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|solutionrelative:sisremaprueba\\views\\alumno\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sisremaprueba\\models\\alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|solutionrelative:sisremaprueba\\models\\alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sisremaprueba\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|solutionrelative:sisremaprueba\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sisremaprueba\\models\\viewmodels\\alumno\\alumnofilterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|solutionrelative:sisremaprueba\\models\\viewmodels\\alumno\\alumnofilterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sisremaprueba\\models\\viewmodels\\matricula\\matriculafilterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|solutionrelative:sisremaprueba\\models\\viewmodels\\matricula\\matriculafilterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sisremaprueba\\models\\viewmodels\\detallematricula\\detallematriculafilterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|solutionrelative:sisremaprueba\\models\\viewmodels\\detallematricula\\detallematriculafilterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sisremaprueba\\models\\viewmodels\\alumno\\alumnoindexviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|solutionrelative:sisremaprueba\\models\\viewmodels\\alumno\\alumnoindexviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sisremaprueba\\controllers\\alumnocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|solutionrelative:sisremaprueba\\controllers\\alumnocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sisremaprueba\\infrastructure\\ipaginatedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|solutionrelative:sisremaprueba\\infrastructure\\ipaginatedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B55251E4-487E-4DD7-A220-7D3F458003F2}|SistemaEscolar.Repositorios\\SistemaEscolar.Repositorios.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sistemaescolar.repositorios\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B55251E4-487E-4DD7-A220-7D3F458003F2}|SistemaEscolar.Repositorios\\SistemaEscolar.Repositorios.csproj|solutionrelative:sistemaescolar.repositorios\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EF9CC7A-3F4A-468D-8D3A-2AC8EB76370A}|SistemaEscolar.Core.Repositorios\\SistemaEscolar.Core.Repositorios.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sistemaescolar.core.repositorios\\entidades\\secciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EF9CC7A-3F4A-468D-8D3A-2AC8EB76370A}|SistemaEscolar.Core.Repositorios\\SistemaEscolar.Core.Repositorios.csproj|solutionrelative:sistemaescolar.core.repositorios\\entidades\\secciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EF9CC7A-3F4A-468D-8D3A-2AC8EB76370A}|SistemaEscolar.Core.Repositorios\\SistemaEscolar.Core.Repositorios.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sistemaescolar.core.repositorios\\entidades\\sexo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EF9CC7A-3F4A-468D-8D3A-2AC8EB76370A}|SistemaEscolar.Core.Repositorios\\SistemaEscolar.Core.Repositorios.csproj|solutionrelative:sistemaescolar.core.repositorios\\entidades\\sexo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EF9CC7A-3F4A-468D-8D3A-2AC8EB76370A}|SistemaEscolar.Core.Repositorios\\SistemaEscolar.Core.Repositorios.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sistemaescolar.core.repositorios\\entidades\\matricula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EF9CC7A-3F4A-468D-8D3A-2AC8EB76370A}|SistemaEscolar.Core.Repositorios\\SistemaEscolar.Core.Repositorios.csproj|solutionrelative:sistemaescolar.core.repositorios\\entidades\\matricula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EF9CC7A-3F4A-468D-8D3A-2AC8EB76370A}|SistemaEscolar.Core.Repositorios\\SistemaEscolar.Core.Repositorios.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sistemaescolar.core.repositorios\\entidades\\docente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EF9CC7A-3F4A-468D-8D3A-2AC8EB76370A}|SistemaEscolar.Core.Repositorios\\SistemaEscolar.Core.Repositorios.csproj|solutionrelative:sistemaescolar.core.repositorios\\entidades\\docente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EF9CC7A-3F4A-468D-8D3A-2AC8EB76370A}|SistemaEscolar.Core.Repositorios\\SistemaEscolar.Core.Repositorios.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sistemaescolar.core.repositorios\\entidades\\detallematricula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EF9CC7A-3F4A-468D-8D3A-2AC8EB76370A}|SistemaEscolar.Core.Repositorios\\SistemaEscolar.Core.Repositorios.csproj|solutionrelative:sistemaescolar.core.repositorios\\entidades\\detallematricula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EF9CC7A-3F4A-468D-8D3A-2AC8EB76370A}|SistemaEscolar.Core.Repositorios\\SistemaEscolar.Core.Repositorios.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sistemaescolar.core.repositorios\\entidades\\alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EF9CC7A-3F4A-468D-8D3A-2AC8EB76370A}|SistemaEscolar.Core.Repositorios\\SistemaEscolar.Core.Repositorios.csproj|solutionrelative:sistemaescolar.core.repositorios\\entidades\\alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EF9CC7A-3F4A-468D-8D3A-2AC8EB76370A}|SistemaEscolar.Core.Repositorios\\SistemaEscolar.Core.Repositorios.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sistemaescolar.core.repositorios\\sistemaescolar.core.repositorios.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2EF9CC7A-3F4A-468D-8D3A-2AC8EB76370A}|SistemaEscolar.Core.Repositorios\\SistemaEscolar.Core.Repositorios.csproj|solutionrelative:sistemaescolar.core.repositorios\\sistemaescolar.core.repositorios.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EF9CC7A-3F4A-468D-8D3A-2AC8EB76370A}|SistemaEscolar.Core.Repositorios\\SistemaEscolar.Core.Repositorios.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sistemaescolar.core.repositorios\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EF9CC7A-3F4A-468D-8D3A-2AC8EB76370A}|SistemaEscolar.Core.Repositorios\\SistemaEscolar.Core.Repositorios.csproj|solutionrelative:sistemaescolar.core.repositorios\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA59BB25-E561-45BC-8404-8C995A989A96}|SistemaEscolar.Core\\SistemaEscolar.Core.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sistemaescolar.core\\sistemaescolar.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FA59BB25-E561-45BC-8404-8C995A989A96}|SistemaEscolar.Core\\SistemaEscolar.Core.csproj|solutionrelative:sistemaescolar.core\\sistemaescolar.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sisremaprueba\\sisremaprueba.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|solutionrelative:sisremaprueba\\sisremaprueba.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B2E777-0D5E-4661-AC43-A8E0A85EC24F}|SistemaEscolar.ReglasNegocio\\SistemaEscolar.ReglasNegocio.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sistemaescolar.reglasnegocio\\sistemaescolar.reglasnegocio.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{62B2E777-0D5E-4661-AC43-A8E0A85EC24F}|SistemaEscolar.ReglasNegocio\\SistemaEscolar.ReglasNegocio.csproj|solutionrelative:sistemaescolar.reglasnegocio\\sistemaescolar.reglasnegocio.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA59BB25-E561-45BC-8404-8C995A989A96}|SistemaEscolar.Core\\SistemaEscolar.Core.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sistemaescolar.core\\dtos\\inicioseciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA59BB25-E561-45BC-8404-8C995A989A96}|SistemaEscolar.Core\\SistemaEscolar.Core.csproj|solutionrelative:sistemaescolar.core\\dtos\\inicioseciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA59BB25-E561-45BC-8404-8C995A989A96}|SistemaEscolar.Core\\SistemaEscolar.Core.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sistemaescolar.core\\dtos\\tokendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA59BB25-E561-45BC-8404-8C995A989A96}|SistemaEscolar.Core\\SistemaEscolar.Core.csproj|solutionrelative:sistemaescolar.core\\dtos\\tokendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sisremaprueba\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|solutionrelative:sisremaprueba\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sisremaprueba\\models\\matricula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|solutionrelative:sisremaprueba\\models\\matricula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B2E777-0D5E-4661-AC43-A8E0A85EC24F}|SistemaEscolar.ReglasNegocio\\SistemaEscolar.ReglasNegocio.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sistemaescolar.reglasnegocio\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62B2E777-0D5E-4661-AC43-A8E0A85EC24F}|SistemaEscolar.ReglasNegocio\\SistemaEscolar.ReglasNegocio.csproj|solutionrelative:sistemaescolar.reglasnegocio\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA59BB25-E561-45BC-8404-8C995A989A96}|SistemaEscolar.Core\\SistemaEscolar.Core.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sistemaescolar.core\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA59BB25-E561-45BC-8404-8C995A989A96}|SistemaEscolar.Core\\SistemaEscolar.Core.csproj|solutionrelative:sistemaescolar.core\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sisremaprueba\\views\\shared\\_pagination.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|solutionrelative:sisremaprueba\\views\\shared\\_pagination.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sisremaprueba\\controllers\\matriculascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|solutionrelative:sisremaprueba\\controllers\\matriculascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\diazj\\Downloads\\BancoWs-master\\BancoWs-master\\Banco.Servicios\\Banco.Servicios.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sisremaprueba\\views\\docente\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|solutionrelative:sisremaprueba\\views\\docente\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sisremaprueba\\views\\matriculas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|solutionrelative:sisremaprueba\\views\\matriculas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sisremaprueba\\views\\detallematricula\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|solutionrelative:sisremaprueba\\views\\detallematricula\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sisremaprueba\\views\\matriculas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|solutionrelative:sisremaprueba\\views\\matriculas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sisremaprueba\\views\\matriculas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|solutionrelative:sisremaprueba\\views\\matriculas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sisremaprueba\\views\\matriculas\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|solutionrelative:sisremaprueba\\views\\matriculas\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sisremaprueba\\views\\matriculas\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|solutionrelative:sisremaprueba\\views\\matriculas\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sisremaprueba\\views\\matriculas\\_matriculaformbodyvm.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|solutionrelative:sisremaprueba\\views\\matriculas\\_matriculaformbodyvm.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sisremaprueba\\controllers\\detallematriculacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|solutionrelative:sisremaprueba\\controllers\\detallematriculacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sisremaprueba\\controllers\\docentecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|solutionrelative:sisremaprueba\\controllers\\docentecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sisremaprueba\\models\\docente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|solutionrelative:sisremaprueba\\models\\docente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sisremaprueba\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|solutionrelative:sisremaprueba\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sisremaprueba\\models\\detallematricula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|solutionrelative:sisremaprueba\\models\\detallematricula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|c:\\users\\diazj\\source\\repos\\respaldo\\sisremaprueba\\sisremaprueba\\models\\secciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6718857-7F3B-4DCB-AEA5-E62F004158C6}|SisremaPrueba\\SisremaPrueba.csproj|solutionrelative:sisremaprueba\\models\\secciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Repositorio.cs",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Repositorios\\Repositorios\\Repositorio.cs",
+              "RelativeDocumentMoniker": "SistemaEscolar.Repositorios\\Repositorios\\Repositorio.cs",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Repositorios\\Repositorios\\Repositorio.cs",
+              "RelativeToolTip": "SistemaEscolar.Repositorios\\Repositorios\\Repositorio.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T02:38:58.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AlumnoRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Repositorios\\Repositorios\\AlumnoRepositorio.cs",
+              "RelativeDocumentMoniker": "SistemaEscolar.Repositorios\\Repositorios\\AlumnoRepositorio.cs",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Repositorios\\Repositorios\\AlumnoRepositorio.cs",
+              "RelativeToolTip": "SistemaEscolar.Repositorios\\Repositorios\\AlumnoRepositorio.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAUwA8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T02:30:56.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "JwtExtensor.cs",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Servicios.Jwt\\JwtExtensor.cs",
+              "RelativeDocumentMoniker": "SistemaEscolar.Servicios.Jwt\\JwtExtensor.cs",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Servicios.Jwt\\JwtExtensor.cs",
+              "RelativeToolTip": "SistemaEscolar.Servicios.Jwt\\JwtExtensor.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwCcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T02:22:56.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TokenServicio.cs",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Servicios.Jwt\\TokenServicio.cs",
+              "RelativeDocumentMoniker": "SistemaEscolar.Servicios.Jwt\\TokenServicio.cs",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Servicios.Jwt\\TokenServicio.cs",
+              "RelativeToolTip": "SistemaEscolar.Servicios.Jwt\\TokenServicio.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T02:21:36.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InicioDeSecionReglaN.cs",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.ReglasNegocio\\ReglasDeNegocios\\InicioDeSecionReglaN.cs",
+              "RelativeDocumentMoniker": "SistemaEscolar.ReglasNegocio\\ReglasDeNegocios\\InicioDeSecionReglaN.cs",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.ReglasNegocio\\ReglasDeNegocios\\InicioDeSecionReglaN.cs",
+              "RelativeToolTip": "SistemaEscolar.ReglasNegocio\\ReglasDeNegocios\\InicioDeSecionReglaN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T19:51:28.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SistemaEscolar.Servicios.Jwt",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Servicios.Jwt\\SistemaEscolar.Servicios.Jwt.csproj",
+              "RelativeDocumentMoniker": "SistemaEscolar.Servicios.Jwt\\SistemaEscolar.Servicios.Jwt.csproj",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Servicios.Jwt\\SistemaEscolar.Servicios.Jwt.csproj",
+              "RelativeToolTip": "SistemaEscolar.Servicios.Jwt\\SistemaEscolar.Servicios.Jwt.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-30T02:27:29.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SistemaEscolar.Repositorios",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Repositorios\\SistemaEscolar.Repositorios.csproj",
+              "RelativeDocumentMoniker": "SistemaEscolar.Repositorios\\SistemaEscolar.Repositorios.csproj",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Repositorios\\SistemaEscolar.Repositorios.csproj",
+              "RelativeToolTip": "SistemaEscolar.Repositorios\\SistemaEscolar.Repositorios.csproj",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-25T19:52:28.529Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SistemaEscolar",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar\\SistemaEscolar.csproj",
+              "RelativeDocumentMoniker": "SistemaEscolar\\SistemaEscolar.csproj",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar\\SistemaEscolar.csproj",
+              "RelativeToolTip": "SistemaEscolar\\SistemaEscolar.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-30T02:25:33.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Servicios.Jwt\\Class1.cs",
+              "RelativeDocumentMoniker": "SistemaEscolar.Servicios.Jwt\\Class1.cs",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Servicios.Jwt\\Class1.cs",
+              "RelativeToolTip": "SistemaEscolar.Servicios.Jwt\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T02:21:13.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_AlumnoFormBodyVM.cshtml",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Views\\Alumno\\_AlumnoFormBodyVM.cshtml",
+              "RelativeDocumentMoniker": "SisremaPrueba\\Views\\Alumno\\_AlumnoFormBodyVM.cshtml",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Views\\Alumno\\_AlumnoFormBodyVM.cshtml",
+              "RelativeToolTip": "SisremaPrueba\\Views\\Alumno\\_AlumnoFormBodyVM.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T17:04:09.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\appsettings.json",
+              "RelativeDocumentMoniker": "SisremaPrueba\\appsettings.json",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\appsettings.json",
+              "RelativeToolTip": "SisremaPrueba\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-25T01:46:56.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "InicioSecionesController.cs",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar\\Controllers\\InicioSecionesController.cs",
+              "RelativeDocumentMoniker": "SistemaEscolar\\Controllers\\InicioSecionesController.cs",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar\\Controllers\\InicioSecionesController.cs",
+              "RelativeToolTip": "SistemaEscolar\\Controllers\\InicioSecionesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T16:33:23.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Repositorios\\Class1.cs",
+              "RelativeDocumentMoniker": "SistemaEscolar.Repositorios\\Class1.cs",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Repositorios\\Class1.cs",
+              "RelativeToolTip": "SistemaEscolar.Repositorios\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T16:23:29.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20251026171128_Migraciones.cs",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Migrations\\20251026171128_Migraciones.cs",
+              "RelativeDocumentMoniker": "SisremaPrueba\\Migrations\\20251026171128_Migraciones.cs",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Migrations\\20251026171128_Migraciones.cs",
+              "RelativeToolTip": "SisremaPrueba\\Migrations\\20251026171128_Migraciones.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:11:28.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Views\\Alumno\\Delete.cshtml",
+              "RelativeDocumentMoniker": "SisremaPrueba\\Views\\Alumno\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Views\\Alumno\\Delete.cshtml",
+              "RelativeToolTip": "SisremaPrueba\\Views\\Alumno\\Delete.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T15:02:29.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Views\\Alumno\\Create.cshtml",
+              "RelativeDocumentMoniker": "SisremaPrueba\\Views\\Alumno\\Create.cshtml",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Views\\Alumno\\Create.cshtml",
+              "RelativeToolTip": "SisremaPrueba\\Views\\Alumno\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T17:06:03.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AlumnoFormViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Models\\ViewModels\\Alumno\\AlumnoFormViewModel.cs",
+              "RelativeDocumentMoniker": "SisremaPrueba\\Models\\ViewModels\\Alumno\\AlumnoFormViewModel.cs",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Models\\ViewModels\\Alumno\\AlumnoFormViewModel.cs",
+              "RelativeToolTip": "SisremaPrueba\\Models\\ViewModels\\Alumno\\AlumnoFormViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T16:59:42.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Views\\Alumno\\Details.cshtml",
+              "RelativeDocumentMoniker": "SisremaPrueba\\Views\\Alumno\\Details.cshtml",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Views\\Alumno\\Details.cshtml",
+              "RelativeToolTip": "SisremaPrueba\\Views\\Alumno\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T17:05:58.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Views\\Alumno\\Edit.cshtml",
+              "RelativeDocumentMoniker": "SisremaPrueba\\Views\\Alumno\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Views\\Alumno\\Edit.cshtml",
+              "RelativeToolTip": "SisremaPrueba\\Views\\Alumno\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T17:05:56.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "SisremaPrueba\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "SisremaPrueba\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAmwDEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T00:33:52.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AlumnoFilterViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Models\\ViewModels\\Alumno\\AlumnoFilterViewModel.cs",
+              "RelativeDocumentMoniker": "SisremaPrueba\\Models\\ViewModels\\Alumno\\AlumnoFilterViewModel.cs",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Models\\ViewModels\\Alumno\\AlumnoFilterViewModel.cs",
+              "RelativeToolTip": "SisremaPrueba\\Models\\ViewModels\\Alumno\\AlumnoFilterViewModel.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAowCEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T16:50:00.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Alumno.cs",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Models\\Alumno.cs",
+              "RelativeDocumentMoniker": "SisremaPrueba\\Models\\Alumno.cs",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Models\\Alumno.cs",
+              "RelativeToolTip": "SisremaPrueba\\Models\\Alumno.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowDAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T23:47:00.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Views\\Alumno\\Index.cshtml",
+              "RelativeDocumentMoniker": "SisremaPrueba\\Views\\Alumno\\Index.cshtml",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Views\\Alumno\\Index.cshtml",
+              "RelativeToolTip": "SisremaPrueba\\Views\\Alumno\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T02:38:11.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MatriculaFilterViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Models\\ViewModels\\Matricula\\MatriculaFilterViewModel.cs",
+              "RelativeDocumentMoniker": "SisremaPrueba\\Models\\ViewModels\\Matricula\\MatriculaFilterViewModel.cs",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Models\\ViewModels\\Matricula\\MatriculaFilterViewModel.cs",
+              "RelativeToolTip": "SisremaPrueba\\Models\\ViewModels\\Matricula\\MatriculaFilterViewModel.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAswAoAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T01:07:00.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DetalleMatriculaFilterViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Models\\ViewModels\\DetalleMatricula\\DetalleMatriculaFilterViewModel.cs",
+              "RelativeDocumentMoniker": "SisremaPrueba\\Models\\ViewModels\\DetalleMatricula\\DetalleMatriculaFilterViewModel.cs",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Models\\ViewModels\\DetalleMatricula\\DetalleMatriculaFilterViewModel.cs",
+              "RelativeToolTip": "SisremaPrueba\\Models\\ViewModels\\DetalleMatricula\\DetalleMatriculaFilterViewModel.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T16:59:46.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AlumnoIndexViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Models\\ViewModels\\Alumno\\AlumnoIndexViewModel.cs",
+              "RelativeDocumentMoniker": "SisremaPrueba\\Models\\ViewModels\\Alumno\\AlumnoIndexViewModel.cs",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Models\\ViewModels\\Alumno\\AlumnoIndexViewModel.cs",
+              "RelativeToolTip": "SisremaPrueba\\Models\\ViewModels\\Alumno\\AlumnoIndexViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T16:59:43.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IPaginatedList.cs",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Infrastructure\\IPaginatedList.cs",
+              "RelativeDocumentMoniker": "SisremaPrueba\\Infrastructure\\IPaginatedList.cs",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Infrastructure\\IPaginatedList.cs",
+              "RelativeToolTip": "SisremaPrueba\\Infrastructure\\IPaginatedList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T16:51:35.156Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Repositorios\\Context\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "SistemaEscolar.Repositorios\\Context\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Repositorios\\Context\\AppDbContext.cs",
+              "RelativeToolTip": "SistemaEscolar.Repositorios\\Context\\AppDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T19:53:25.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AlumnoController.cs",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Controllers\\AlumnoController.cs",
+              "RelativeDocumentMoniker": "SisremaPrueba\\Controllers\\AlumnoController.cs",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Controllers\\AlumnoController.cs",
+              "RelativeToolTip": "SisremaPrueba\\Controllers\\AlumnoController.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAgwGcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T23:50:06.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Secciones.cs",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Core.Repositorios\\Entidades\\Secciones.cs",
+              "RelativeDocumentMoniker": "SistemaEscolar.Core.Repositorios\\Entidades\\Secciones.cs",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Core.Repositorios\\Entidades\\Secciones.cs",
+              "RelativeToolTip": "SistemaEscolar.Core.Repositorios\\Entidades\\Secciones.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAA+wA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T20:02:56.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Sexo.cs",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Core.Repositorios\\Entidades\\Sexo.cs",
+              "RelativeDocumentMoniker": "SistemaEscolar.Core.Repositorios\\Entidades\\Sexo.cs",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Core.Repositorios\\Entidades\\Sexo.cs",
+              "RelativeToolTip": "SistemaEscolar.Core.Repositorios\\Entidades\\Sexo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T20:03:03.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Matricula.cs",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Core.Repositorios\\Entidades\\Matricula.cs",
+              "RelativeDocumentMoniker": "SistemaEscolar.Core.Repositorios\\Entidades\\Matricula.cs",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Core.Repositorios\\Entidades\\Matricula.cs",
+              "RelativeToolTip": "SistemaEscolar.Core.Repositorios\\Entidades\\Matricula.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T20:02:42.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Docente.cs",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Core.Repositorios\\Entidades\\Docente.cs",
+              "RelativeDocumentMoniker": "SistemaEscolar.Core.Repositorios\\Entidades\\Docente.cs",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Core.Repositorios\\Entidades\\Docente.cs",
+              "RelativeToolTip": "SistemaEscolar.Core.Repositorios\\Entidades\\Docente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T20:02:35.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "DetalleMatricula.cs",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Core.Repositorios\\Entidades\\DetalleMatricula.cs",
+              "RelativeDocumentMoniker": "SistemaEscolar.Core.Repositorios\\Entidades\\DetalleMatricula.cs",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Core.Repositorios\\Entidades\\DetalleMatricula.cs",
+              "RelativeToolTip": "SistemaEscolar.Core.Repositorios\\Entidades\\DetalleMatricula.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T20:02:28.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Alumno.cs",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Core.Repositorios\\Entidades\\Alumno.cs",
+              "RelativeDocumentMoniker": "SistemaEscolar.Core.Repositorios\\Entidades\\Alumno.cs",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Core.Repositorios\\Entidades\\Alumno.cs",
+              "RelativeToolTip": "SistemaEscolar.Core.Repositorios\\Entidades\\Alumno.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T20:01:50.826Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "SistemaEscolar.Core.Repositorios",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Core.Repositorios\\SistemaEscolar.Core.Repositorios.csproj",
+              "RelativeDocumentMoniker": "SistemaEscolar.Core.Repositorios\\SistemaEscolar.Core.Repositorios.csproj",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Core.Repositorios\\SistemaEscolar.Core.Repositorios.csproj",
+              "RelativeToolTip": "SistemaEscolar.Core.Repositorios\\SistemaEscolar.Core.Repositorios.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-25T20:00:20.826Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Core.Repositorios\\Class1.cs",
+              "RelativeDocumentMoniker": "SistemaEscolar.Core.Repositorios\\Class1.cs",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Core.Repositorios\\Class1.cs",
+              "RelativeToolTip": "SistemaEscolar.Core.Repositorios\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T20:00:09.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "SisremaPrueba",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\SisremaPrueba.csproj",
+              "RelativeDocumentMoniker": "SisremaPrueba\\SisremaPrueba.csproj",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\SisremaPrueba.csproj",
+              "RelativeToolTip": "SisremaPrueba\\SisremaPrueba.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-25T19:56:51.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "SistemaEscolar.Core",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Core\\SistemaEscolar.Core.csproj",
+              "RelativeDocumentMoniker": "SistemaEscolar.Core\\SistemaEscolar.Core.csproj",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Core\\SistemaEscolar.Core.csproj",
+              "RelativeToolTip": "SistemaEscolar.Core\\SistemaEscolar.Core.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-25T16:25:18.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "SistemaEscolar.ReglasNegocio",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.ReglasNegocio\\SistemaEscolar.ReglasNegocio.csproj",
+              "RelativeDocumentMoniker": "SistemaEscolar.ReglasNegocio\\SistemaEscolar.ReglasNegocio.csproj",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.ReglasNegocio\\SistemaEscolar.ReglasNegocio.csproj",
+              "RelativeToolTip": "SistemaEscolar.ReglasNegocio\\SistemaEscolar.ReglasNegocio.csproj",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-25T19:50:31.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "TokenDto.cs",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Core\\Dtos\\TokenDto.cs",
+              "RelativeDocumentMoniker": "SistemaEscolar.Core\\Dtos\\TokenDto.cs",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Core\\Dtos\\TokenDto.cs",
+              "RelativeToolTip": "SistemaEscolar.Core\\Dtos\\TokenDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T16:32:25.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "InicioSecionDto.cs",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Core\\Dtos\\InicioSecionDto.cs",
+              "RelativeDocumentMoniker": "SistemaEscolar.Core\\Dtos\\InicioSecionDto.cs",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Core\\Dtos\\InicioSecionDto.cs",
+              "RelativeToolTip": "SistemaEscolar.Core\\Dtos\\InicioSecionDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T16:25:51.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "SisremaPrueba\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "SisremaPrueba\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAABsAAACrAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T15:20:49.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Matricula.cs",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Models\\Matricula.cs",
+              "RelativeDocumentMoniker": "SisremaPrueba\\Models\\Matricula.cs",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Models\\Matricula.cs",
+              "RelativeToolTip": "SisremaPrueba\\Models\\Matricula.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T23:48:24.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.ReglasNegocio\\Class1.cs",
+              "RelativeDocumentMoniker": "SistemaEscolar.ReglasNegocio\\Class1.cs",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.ReglasNegocio\\Class1.cs",
+              "RelativeToolTip": "SistemaEscolar.ReglasNegocio\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T16:25:03.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Core\\Class1.cs",
+              "RelativeDocumentMoniker": "SistemaEscolar.Core\\Class1.cs",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SistemaEscolar.Core\\Class1.cs",
+              "RelativeToolTip": "SistemaEscolar.Core\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T16:24:19.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "_Pagination.cshtml",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Views\\Shared\\_Pagination.cshtml",
+              "RelativeDocumentMoniker": "SisremaPrueba\\Views\\Shared\\_Pagination.cshtml",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Views\\Shared\\_Pagination.cshtml",
+              "RelativeToolTip": "SisremaPrueba\\Views\\Shared\\_Pagination.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T15:20:47.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Banco.Servicios.csproj",
+              "DocumentMoniker": "C:\\Users\\diazj\\Downloads\\BancoWs-master\\BancoWs-master\\Banco.Servicios\\Banco.Servicios.csproj",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Downloads\\BancoWs-master\\BancoWs-master\\Banco.Servicios\\Banco.Servicios.csproj",
+              "ToolTip": "C:\\Users\\diazj\\Downloads\\BancoWs-master\\BancoWs-master\\Banco.Servicios\\Banco.Servicios.csproj",
+              "RelativeToolTip": "..\\..\\..\\..\\Downloads\\BancoWs-master\\BancoWs-master\\Banco.Servicios\\Banco.Servicios.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-25T14:51:16.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "MatriculasController.cs",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Controllers\\MatriculasController.cs",
+              "RelativeDocumentMoniker": "SisremaPrueba\\Controllers\\MatriculasController.cs",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Controllers\\MatriculasController.cs",
+              "RelativeToolTip": "SisremaPrueba\\Controllers\\MatriculasController.cs",
+              "ViewState": "AgIAAFABAAAAAAAAAAAiwFMBAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T01:11:04.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Views\\DetalleMatricula\\Index.cshtml",
+              "RelativeDocumentMoniker": "SisremaPrueba\\Views\\DetalleMatricula\\Index.cshtml",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Views\\DetalleMatricula\\Index.cshtml",
+              "RelativeToolTip": "SisremaPrueba\\Views\\DetalleMatricula\\Index.cshtml",
+              "ViewState": "AgIAAFkAAAAAAAAAAIBJwGYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T01:38:49.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Views\\Matriculas\\Index.cshtml",
+              "RelativeDocumentMoniker": "SisremaPrueba\\Views\\Matriculas\\Index.cshtml",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Views\\Matriculas\\Index.cshtml",
+              "RelativeToolTip": "SisremaPrueba\\Views\\Matriculas\\Index.cshtml",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAUwH4AAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T01:48:36.682Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Views\\Matriculas\\Create.cshtml",
+              "RelativeDocumentMoniker": "SisremaPrueba\\Views\\Matriculas\\Create.cshtml",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Views\\Matriculas\\Create.cshtml",
+              "RelativeToolTip": "SisremaPrueba\\Views\\Matriculas\\Create.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T01:54:37.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Views\\Docente\\Index.cshtml",
+              "RelativeDocumentMoniker": "SisremaPrueba\\Views\\Docente\\Index.cshtml",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Views\\Docente\\Index.cshtml",
+              "RelativeToolTip": "SisremaPrueba\\Views\\Docente\\Index.cshtml",
+              "ViewState": "AgIAAHsAAAAAAAAAAIBJwIYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T00:00:53.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Views\\Matriculas\\Edit.cshtml",
+              "RelativeDocumentMoniker": "SisremaPrueba\\Views\\Matriculas\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Views\\Matriculas\\Edit.cshtml",
+              "RelativeToolTip": "SisremaPrueba\\Views\\Matriculas\\Edit.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T01:46:48.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Views\\Matriculas\\Delete.cshtml",
+              "RelativeDocumentMoniker": "SisremaPrueba\\Views\\Matriculas\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Views\\Matriculas\\Delete.cshtml",
+              "RelativeToolTip": "SisremaPrueba\\Views\\Matriculas\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T01:46:44.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Views\\Matriculas\\Details.cshtml",
+              "RelativeDocumentMoniker": "SisremaPrueba\\Views\\Matriculas\\Details.cshtml",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Views\\Matriculas\\Details.cshtml",
+              "RelativeToolTip": "SisremaPrueba\\Views\\Matriculas\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwA0AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T01:46:25.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "_MatriculaFormBodyVM.cshtml",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Views\\Matriculas\\_MatriculaFormBodyVM.cshtml",
+              "RelativeDocumentMoniker": "SisremaPrueba\\Views\\Matriculas\\_MatriculaFormBodyVM.cshtml",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Views\\Matriculas\\_MatriculaFormBodyVM.cshtml",
+              "RelativeToolTip": "SisremaPrueba\\Views\\Matriculas\\_MatriculaFormBodyVM.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T01:40:16.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "DetalleMatriculaController.cs",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Controllers\\DetalleMatriculaController.cs",
+              "RelativeDocumentMoniker": "SisremaPrueba\\Controllers\\DetalleMatriculaController.cs",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Controllers\\DetalleMatriculaController.cs",
+              "RelativeToolTip": "SisremaPrueba\\Controllers\\DetalleMatriculaController.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAkwHUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T01:03:05.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "DocenteController.cs",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Controllers\\DocenteController.cs",
+              "RelativeDocumentMoniker": "SisremaPrueba\\Controllers\\DocenteController.cs",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Controllers\\DocenteController.cs",
+              "RelativeToolTip": "SisremaPrueba\\Controllers\\DocenteController.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T23:39:53.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "SisremaPrueba\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "SisremaPrueba\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T23:48:48.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "DetalleMatricula.cs",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Models\\DetalleMatricula.cs",
+              "RelativeDocumentMoniker": "SisremaPrueba\\Models\\DetalleMatricula.cs",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Models\\DetalleMatricula.cs",
+              "RelativeToolTip": "SisremaPrueba\\Models\\DetalleMatricula.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T23:48:34.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "Secciones.cs",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Models\\Secciones.cs",
+              "RelativeDocumentMoniker": "SisremaPrueba\\Models\\Secciones.cs",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Models\\Secciones.cs",
+              "RelativeToolTip": "SisremaPrueba\\Models\\Secciones.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T23:48:28.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Docente.cs",
+              "DocumentMoniker": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Models\\Docente.cs",
+              "RelativeDocumentMoniker": "SisremaPrueba\\Models\\Docente.cs",
+              "ToolTip": "C:\\Users\\diazj\\source\\repos\\Respaldo\\SisremaPrueba\\SisremaPrueba\\Models\\Docente.cs",
+              "RelativeToolTip": "SisremaPrueba\\Models\\Docente.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAADwvz4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T23:48:11.91Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

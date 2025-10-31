@@ -1,0 +1,110 @@
+﻿@using SisremaPrueba.Models.ViewModels.Docentes
+@model DocenteFormViewModel
+@{
+    ViewData["Title"] = "Edit";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h1>Edit</h1>
+
+<h4>Docente</h4>
+<h1>Edit</h1>
+
+<form asp-action="Edit" method="post">
+    @Html.AntiForgeryToken()
+    <input type="hidden" asp-for="Docente.IDDOCENTE" />
+
+    <div class="mb-3">
+        <label class="form-label">ID</label>
+        <input class="form-control" value="@Model.Docente.IDDOCENTE" disabled />
+    </div>
+
+    <partial name="_DocenteFormBodyVM" model="Model" />
+
+    <div class="mt-3 d-flex gap-2">
+        <button type="submit" class="btn btn-primary">Guardar</button>
+        <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+    </div>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
+
+@{
+    /*<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Edit">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="IDDOCENTE" />
+            <div class="form-group">
+                <label asp-for="NOMBRE" class="control-label"></label>
+                <input asp-for="NOMBRE" class="form-control" />
+                <span asp-validation-for="NOMBRE" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="APPATERNO" class="control-label"></label>
+                <input asp-for="APPATERNO" class="form-control" />
+                <span asp-validation-for="APPATERNO" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="APMATERNO" class="control-label"></label>
+                <input asp-for="APMATERNO" class="form-control" />
+                <span asp-validation-for="APMATERNO" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="IIDSEXO" class="control-label"></label>
+                <select asp-for="IIDSEXO" class="form-control" asp-items="ViewBag.IIDSEXO"></select>
+                <span asp-validation-for="IIDSEXO" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="DIRECCION" class="control-label"></label>
+                <input asp-for="DIRECCION" class="form-control" />
+                <span asp-validation-for="DIRECCION" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="TELEFONOCELULAR" class="control-label"></label>
+                <input asp-for="TELEFONOCELULAR" class="form-control" />
+                <span asp-validation-for="TELEFONOCELULAR" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="TELEFONOFIJO" class="control-label"></label>
+                <input asp-for="TELEFONOFIJO" class="form-control" />
+                <span asp-validation-for="TELEFONOFIJO" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="EMAIL" class="control-label"></label>
+                <input asp-for="EMAIL" class="form-control" />
+                <span asp-validation-for="EMAIL" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="FECHACONTRATO" class="control-label"></label>
+                <input asp-for="FECHACONTRATO" class="form-control" />
+                <span asp-validation-for="FECHACONTRATO" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="IDMODALIDADCONTRATO" class="control-label"></label>
+                <select asp-for="IDMODALIDADCONTRATO" class="form-control" asp-items="ViewBag.IDMODALIDADCONTRATO"></select>
+                <span asp-validation-for="IDMODALIDADCONTRATO" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="BMODALIDAD" class="control-label"></label>
+                <input asp-for="BMODALIDAD" class="form-control" />
+                <span asp-validation-for="BMODALIDAD" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Save" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}*/
+}

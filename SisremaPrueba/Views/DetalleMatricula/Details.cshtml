@@ -1,0 +1,94 @@
+﻿@model SisremaPrueba.Models.DetalleMatricula
+
+@{
+    ViewData["Title"] = "Details";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<h1>Detalle Matrícula</h1>
+
+<dl class="row">
+    <dt class="col-sm-3">ID Detalle Matrícula</dt>
+    <dd class="col-sm-9">@Model.IDDETALLEMATRICULA</dd>
+
+    <dt class="col-sm-3">Id Matricula</dt>
+    <dd class="col-sm-9">@Model.IDMATRICULA</dd>
+       
+
+    <dt class="col-sm-3">Grupo </dt>
+    <dd class="col-sm-9">@Model.CURSOS?.NOMBRE</dd>
+    <dt class="col-sm-3">Nota 1</dt>
+    <dd class="col-sm-9">@Model.NOTA1</dd>
+    <dt class="col-sm-3">Nota 2</dt>
+    <dd class="col-sm-9">@Model.NOTA2</dd>
+    <dt class="col-sm-3">Nota 3</dt>
+    <dd class="col-sm-9">@Model.NOTA3</dd>
+    <dt class="col-sm-3">Nota 4</dt>
+    <dd class="col-sm-9">@Model.NOTA4</dd>
+    <dt class="col-sm-3">Promedio</dt>
+    <dd class="col-sm-9">@Model.PROMEDIO</dd>
+
+  
+</dl>
+
+<div class="d-flex gap-2">
+    <a asp-action="Edit" asp-route-id="@Model.IDDETALLEMATRICULA" class="btn btn-warning">Editar</a>
+    <a asp-action="Index" class="btn btn-secondary">Volver</a>
+</div>
+
+@{
+    /*<h1>Details</h1>
+
+<div>
+    <h4>DetalleMatricula</h4>
+    <hr />
+    <dl class="row">
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.MATRICULA)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.MATRICULA.IDMATRICULA)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.CURSOS)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.CURSOS.DESCRIPCION)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.NOTA1)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.NOTA1)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.NOTA2)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.NOTA2)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.NOTA3)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.NOTA3)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.NOTA4)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.NOTA4)
+        </dd>
+     
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.PROMEDIO)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.PROMEDIO)
+        </dd>
+    </dl>
+</div>
+<div>
+    <a asp-action="Edit" asp-route-id="@Model?.IDDETALLEMATRICULA">Edit</a> |
+    <a asp-action="Index">Back to List</a>
+</div>*/
+}

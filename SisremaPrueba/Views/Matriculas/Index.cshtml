@@ -1,0 +1,254 @@
+﻿@model SisremaPrueba.Models.ViewModels.Matricula.MatriculaIndexViewModel
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+@{
+
+
+    <div class="row g-3">
+        <!-- Filtro -->
+        <div class="col-12 col-xl-3">
+            <div class="card">
+                <div class="card-header">Filtro</div>
+                <div class="card-body">
+                    <form method="get" class="vstack gap-3">
+                        <input type="hidden" name="mode" value="filter" />
+
+                        <div class="row g-2">
+                            <div class="col-6">
+                                <label asp-for="Filtro.IDMATRICULA" class="form-label"></label>
+                                <input asp-for="Filtro.IDMATRICULA" class="form-control" />
+                            </div>
+                            
+                        </div>
+                        <div class="col-6">
+                            <label asp-for="Filtro.NUMEROMATRICULA" class="form-label"></label>
+                            <input asp-for="Filtro.NUMEROMATRICULA" class="form-control" />
+                        </div>
+                        <div>
+                            <label asp-for="Filtro.IDPERIODO" class="form-label"></label>
+                            <select asp-for="Filtro.IDPERIODO" asp-items="Model.Filtro.ListaPeriodo" class="form-select">
+                                <option value="">(Todas)</option>
+                            </select>
+                        </div>
+                        <div class="row g-2">
+                            <div class="col">
+                                <label asp-for="Filtro.FECHAINICIO" class="form-label"></label>
+                                <input asp-for="Filtro.FECHAINICIO" type="date" class="form-control" />
+                            </div>
+                            <div class="col">
+                                <label asp-for="Filtro.FECHAFIN" class="form-label"></label>
+                                <input asp-for="Filtro.FECHAFIN" type="date" class="form-control" />
+                            </div>
+                        </div>
+                                       
+                       
+                        <div>
+                            <label asp-for="Filtro.IDGRADO" class="form-label"></label>
+                            <select asp-for="Filtro.ListaGrados" asp-items="Model.Filtro.ListaGrados" class="form-select">
+                                <option value="">(Todas)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label asp-for="Filtro.IDSECCION" class="form-label"></label>
+                            <select asp-for="Filtro.IDSECCION" asp-items="Model.Filtro.ListaSecciones" class="form-select">
+                                <option value="">(Todas)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label asp-for="Filtro.IIDALUMNO" class="form-label"></label>
+                            <select asp-for="Filtro.IIDALUMNO" asp-items="Model.Filtro.ListaAlumnos" class="form-select">
+                                <option value="">(Todas)</option>
+                            </select>
+                        </div>
+
+                       
+
+                       
+
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-primary">Aplicar Filtro</button>
+                        </div>
+                    </form>
+
+                    <form method="get" class="mt-2 d-grid">
+                        <input type="hidden" name="mode" value="all" />
+                        <button class="btn btn-outline-secondary">Mostrar todos</button>
+                    </form>
+
+                    <a class="btn btn-success mt-3 w-100" asp-action="Create">Crear</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Resultados -->
+        <div class="col-12 col-xl-9">
+            <div class="card">
+                <div class="card-header d-flex justify-content-between align-items-center">
+                    <span>Resultados (@Model.Resultados?.TotalCount ?? 0)</span>
+                </div>
+                <div class="card-body p-0">
+                    <form method="get" class="m-0 p-0">
+                        <input type="hidden" name="mode" value="filter" />
+                        <!-- Hiddens para conservar filtros al paginar -->
+                        <input type="hidden" name="Filtro.IDMATRICULA" value="@(Model.Filtro.IDMATRICULA)" />
+                        <input type="hidden" name="Filtro.NUMEROMATRICULA" value="@(Model.Filtro.NUMEROMATRICULA)" />
+                        <input type="hidden" name="Filtro.Filtro.IDPERIODO" value="@(Model.Filtro.IDPERIODO)" />
+                        <input type="hidden" name="Filtro.FechaDesde" value="@(Model.Filtro.FECHAINICIO?.ToString("yyyy-MM-dd"))" />
+                        <input type="hidden" name="Filtro.FechaHasta" value="@(Model.Filtro.FECHAFIN?.ToString("yyyy-MM-dd"))" />
+                        <input type="hidden" name="Filtro.IDGRADO" value="@(Model.Filtro.IDGRADO)" />
+                        <input type="hidden" name="Filtro.Filtro.IDSECCION" value="@(Model.Filtro.IDSECCION)" />
+                        <input type="hidden" name="Filtro.Filtro.IIDALUMNO" value="@(Model.Filtro.IIDALUMNO)" />
+
+
+
+
+                        <table class="table table-striped table-hover mb-0">
+                            <thead>
+                                <tr>
+                                    <th>No Matricula</th>
+                                    <th>Periodo</th>
+                                    <th>FechaInicio</th>
+                                    <th>FechaFin</th>
+                                    <th>Grado</th>
+                                    <th>Seccion</th>
+                                    <th>Alumno</th>
+                                    <th></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @if (Model.Resultados is not null)
+                                {
+                                    foreach (var p in Model.Resultados)
+                                    {
+                                        <tr>
+                                            <td>@p.NUMEROMATRICULA</td>
+                                            <td>@p.PERIODO?.NOMBRE</td>
+                                            <td>@p.FECHAINICIO</td>
+                                            <td>@p.FECHAFIN</td>
+                                            <td>@p.GRADO?.NOMBRE</td>
+                                            <td>@p.SECCION?.NOMBRE</td>
+                                            <td>
+                                                @($"{p.ALUMNO?.APPATERNO} {p.ALUMNO?.APMATERNO} {p.ALUMNO?.NOMBRE}")
+
+                                            <td class="text-nowrap">
+                                                <a class="btn btn-sm btn-outline-secondary" asp-action="Details" asp-route-id="@p.IDMATRICULA">Consultar</a>
+                                                <a class="btn btn-sm btn-warning" asp-action="Edit" asp-route-id="@p.IDMATRICULA">Editar</a>
+                                                <a class="btn btn-sm btn-danger" asp-action="Delete" asp-route-id="@p.IDMATRICULA">Borrar</a>
+                                            </td>
+                                        </tr>
+                                    }
+                                }
+                            </tbody>
+                        </table>
+
+                        <div class="p-3">
+                            @if (Model.Resultados is not null)
+                            {
+                                @await Html.PartialAsync("_Pagination", Model.Resultados)
+                            }
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    /*<h1>Index</h1>
+     * 
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table table-striped table-hover align-middle">
+    <thead>
+        <tr>
+            <th>Periodo</th>
+            <th>Fecha Inicio</th>
+            <th>Fecha Fin</th>
+            <th>Grado</th>
+            <th>Sección</th>
+            <th>Alumno</th>
+            <th class="text-center">Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.PERIODO?.NOMBRE</td>
+                <td>@(item.FECHAINICIO?.ToString("dd/MM/yyyy"))</td>
+                <td>@(item.FECHAFIN?.ToString("dd/MM/yyyy"))</td>
+                <td>@item.GRADO?.NOMBRE</td>
+                <td>@item.SECCION?.NOMBRE</td>
+                <td>
+                    @($"{item.ALUMNO?.APPATERNO} {item.ALUMNO?.APMATERNO} {item.ALUMNO?.NOMBRE}")
+                </td>
+                <td class="text-center">
+                    <a class="btn btn-sm btn-primary" asp-action="Edit" asp-route-id="@item.IDMATRICULA">Editar</a>
+                    <a class="btn btn-sm btn-info" asp-action="Details" asp-route-id="@item.IDMATRICULA">Detalles</a>
+                    <a class="btn btn-sm btn-danger" asp-action="Delete" asp-route-id="@item.IDMATRICULA">Borrar</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@{
+    /*<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.PERIODO)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.FECHAINICIO)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.FECHAFIN)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.GRADO)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.SECCION)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ALUMNO)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>
+                    @Html.DisplayFor(modelItem => item.PERIODO.NOMBRE)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.FECHAINICIO)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.FECHAFIN)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.GRADO.NOMBRE)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.SECCION.NOMBRE)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.ALUMNO.APMATERNO)
+                </td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@item.IDMATRICULA">Edit</a> |
+                    <a asp-action="Details" asp-route-id="@item.IDMATRICULA">Details</a> |
+                    <a asp-action="Delete" asp-route-id="@item.IDMATRICULA">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>*/
+}

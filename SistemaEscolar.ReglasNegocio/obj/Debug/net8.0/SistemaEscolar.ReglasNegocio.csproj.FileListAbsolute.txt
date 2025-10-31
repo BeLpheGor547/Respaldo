@@ -1,0 +1,11 @@
+C:\Users\diazj\source\repos\Respaldo\SisremaPrueba\SistemaEscolar.ReglasNegocio\bin\Debug\net8.0\SistemaEscolar.ReglasNegocio.deps.json
+C:\Users\diazj\source\repos\Respaldo\SisremaPrueba\SistemaEscolar.ReglasNegocio\bin\Debug\net8.0\SistemaEscolar.ReglasNegocio.dll
+C:\Users\diazj\source\repos\Respaldo\SisremaPrueba\SistemaEscolar.ReglasNegocio\bin\Debug\net8.0\SistemaEscolar.ReglasNegocio.pdb
+C:\Users\diazj\source\repos\Respaldo\SisremaPrueba\SistemaEscolar.ReglasNegocio\obj\Debug\net8.0\SistemaEscolar.ReglasNegocio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\diazj\source\repos\Respaldo\SisremaPrueba\SistemaEscolar.ReglasNegocio\obj\Debug\net8.0\SistemaEscolar.ReglasNegocio.AssemblyInfoInputs.cache
+C:\Users\diazj\source\repos\Respaldo\SisremaPrueba\SistemaEscolar.ReglasNegocio\obj\Debug\net8.0\SistemaEscolar.ReglasNegocio.AssemblyInfo.cs
+C:\Users\diazj\source\repos\Respaldo\SisremaPrueba\SistemaEscolar.ReglasNegocio\obj\Debug\net8.0\SistemaEscolar.ReglasNegocio.csproj.CoreCompileInputs.cache
+C:\Users\diazj\source\repos\Respaldo\SisremaPrueba\SistemaEscolar.ReglasNegocio\obj\Debug\net8.0\SistemaEscolar.ReglasNegocio.dll
+C:\Users\diazj\source\repos\Respaldo\SisremaPrueba\SistemaEscolar.ReglasNegocio\obj\Debug\net8.0\refint\SistemaEscolar.ReglasNegocio.dll
+C:\Users\diazj\source\repos\Respaldo\SisremaPrueba\SistemaEscolar.ReglasNegocio\obj\Debug\net8.0\SistemaEscolar.ReglasNegocio.pdb
+C:\Users\diazj\source\repos\Respaldo\SisremaPrueba\SistemaEscolar.ReglasNegocio\obj\Debug\net8.0\ref\SistemaEscolar.ReglasNegocio.dll
